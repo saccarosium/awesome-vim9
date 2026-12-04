@@ -189,7 +189,7 @@ https://github.com/neoclide/vimls-go
 
 https://github.com/habamax/.vim
 https://github.com/kennypete/.vimrc
-https://github.com/lacygoill/config/tree/main/.vim
+https://github.com/lacygoill/config/tree/main/.config/vim
 https://github.com/bennyyip/dot-vim
 https://codeberg.org/mao-yining/dotfile_vim
 https://github.com/64-bitman/vim-config
