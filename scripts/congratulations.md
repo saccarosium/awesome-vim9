@@ -44,3 +44,6 @@
 2026-10-03T12:12:35.070574 - h-east/lsp.vim crossed a star threshold: 8 -> 10 stars.
 2026-10-03T12:12:35.071923 - ShayHill/vim9-limelight crossed a star threshold: 10 -> 9 stars.
 2026-10-18T09:21:56.335320 - ShayHill/vim9-limelight crossed a star threshold: 9 -> 10 stars.
+2026-12-06T15:40:34.341784 - mags/vim-srt crossed a star threshold: 0 -> 1 stars.
+2026-12-06T15:40:34.344196 - neoclide/vimls-go crossed a star threshold: 22 -> 27 stars.
+2026-12-06T15:40:34.345608 - lacygoill/config crossed a star threshold: 0 -> 0 stars.
