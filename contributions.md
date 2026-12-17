@@ -111,6 +111,7 @@ https://codeberg.org/lifepillar/vim-devel
 
 # Markdown
 
+https://github.com/DanBradbury/prettyview.vim
 https://github.com/JosefAlbers/thumb
 https://github.com/ubaldot/vim-markdown-extras
 https://github.com/greeschenko/vimsidian
