@@ -137,6 +137,7 @@ https://github.com/monkoose/vim9-stargate
 
 # Plugin Management
 
+https://github.com/DanBradbury/packview.vim
 https://github.com/bennyyip/plugpac.vim
 
 # Quickfix
