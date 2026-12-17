@@ -10,6 +10,7 @@ https://github.com/russt/vimgem
 
 https://codeberg.org/micdzu/aalto.vim
 https://codeberg.org/mao-yining/vim-catppuccin
+https://github.com/DanBradbury/tokyonight.vim
 https://github.com/zhixiao-zhang/vim-light-pink
 
 # Command Execution
