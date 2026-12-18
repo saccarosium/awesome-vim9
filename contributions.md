@@ -10,6 +10,7 @@ https://github.com/russt/vimgem
 
 https://codeberg.org/micdzu/aalto.vim
 https://codeberg.org/mao-yining/vim-catppuccin
+https://github.com/DanBradbury/tokyonight.vim
 https://github.com/zhixiao-zhang/vim-light-pink
 
 # Command Execution
@@ -110,6 +111,7 @@ https://codeberg.org/lifepillar/vim-devel
 
 # Markdown
 
+https://github.com/DanBradbury/prettyview.vim
 https://github.com/JosefAlbers/thumb
 https://github.com/ubaldot/vim-markdown-extras
 https://github.com/greeschenko/vimsidian
@@ -135,6 +137,7 @@ https://github.com/monkoose/vim9-stargate
 
 # Plugin Management
 
+https://github.com/DanBradbury/packview.vim
 https://github.com/bennyyip/plugpac.vim
 
 # Quickfix
@@ -184,6 +187,7 @@ https://github.com/ubaldot/vim9-conversion-aid
 https://github.com/lacygoill/vim9asm
 https://github.com/h-east/vim9ls
 https://github.com/neoclide/vimls-go
+https://github.com/DanBradbury/vinter
 
 # Vimrc
 
