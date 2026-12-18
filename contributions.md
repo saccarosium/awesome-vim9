@@ -9,8 +9,8 @@ https://github.com/russt/vimgem
 # Color Scheme
 
 https://codeberg.org/micdzu/aalto.vim
-https://codeberg.org/mao-yining/vim-catppuccin
 https://github.com/DanBradbury/tokyonight.vim
+https://codeberg.org/mao-yining/vim-catppuccin
 https://github.com/zhixiao-zhang/vim-light-pink
 
 # Command Execution

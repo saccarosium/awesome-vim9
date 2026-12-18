@@ -55,6 +55,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 |     |     |     |
 | --- | --- | --- |
 | [micdzu/aalto.vim](https://codeberg.org/micdzu/aalto.vim) |  A Vim (v9) colorscheme where structure becomes visible — and everything else fades away.  | ⭐2 |
+| [DanBradbury/tokyonight.vim](https://github.com/DanBradbury/tokyonight.vim) | Tokyo Night for mainline Vim, written in Vim9 script. Includes Night, Storm, Moon, and Day. | ⭐0 |
 | [mao-yining/vim-catppuccin](https://codeberg.org/mao-yining/vim-catppuccin) | 🧋 Soothing pastel theme for Vim  | ⭐1 |
 | [zhixiao-zhang/vim-light-pink](https://github.com/zhixiao-zhang/vim-light-pink) | A vim color scheme reproduction of a vscode theme. | ⭐0 |
 
@@ -161,7 +162,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 |     |     |     |
 | --- | --- | --- |
 | [DanielViberg/lsp](https://github.com/DanielViberg/lsp) | A lightweight, pure vim9script lsp client | ⭐2 |
-| [yegappan/lsp](https://github.com/yegappan/lsp/tree/main) | Language Server Protocol (LSP) plugin for Vim9 | ⭐792 |
+| [yegappan/lsp](https://github.com/yegappan/lsp/tree/main) | Language Server Protocol (LSP) plugin for Vim9 | ⭐797 |
 | [h-east/lsp.vim](https://github.com/h-east/lsp.vim) | A Language Server Protocol client for Vim, written in Vim9 script. | ⭐14 |
 | [creativenull/vim-lspclient](https://github.com/creativenull/vim-lspclient) | A highly experimental lsp client for vim. Written in vim9script. | ⭐18 |
 | [saccarosium/yegappan-lsp-settings](https://github.com/saccarosium/yegappan-lsp-settings) | Quickstart configs for yeggapan lsp client | ⭐4 |
@@ -178,6 +179,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 
 |     |     |     |
 | --- | --- | --- |
+| [DanBradbury/prettyview.vim](https://github.com/DanBradbury/prettyview.vim) | Render markdown inside Vim: :PrettyView toggles between source and a styled rendering (Vim9 script) | ⭐1 |
 | [JosefAlbers/thumb](https://github.com/JosefAlbers/thumb) | Popup images and render LaTeX directly in Vim | ⭐0 |
 | [ubaldot/vim-markdown-extras](https://github.com/ubaldot/vim-markdown-extras) | Modern note taking plugin with markdown focus | ⭐13 |
 | [greeschenko/vimsidian](https://github.com/greeschenko/vimsidian) | Minimalistic Obsidian-like note system inside Vim (Vim9script). | ⭐2 |
@@ -209,6 +211,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 
 |     |     |     |
 | --- | --- | --- |
+| [DanBradbury/packview.vim](https://github.com/DanBradbury/packview.vim) | A Vim9 plugin manager for Vim with lockfile-based installs, lazy loading, and an interactive dashboard. | ⭐1 |
 | [bennyyip/plugpac.vim](https://github.com/bennyyip/plugpac.vim) | Plugpac is a plugin manger written in Vim9 based on minpac, provides vim-plug-like experience | ⭐62 |
 
 ## Quickfix
@@ -226,7 +229,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 | --- | --- | --- |
 | [senioria/lines9](https://github.com/senioria/lines9) | A statusline/tabline plugin written in vim9script | ⭐2 |
 | [Bakudankun/qline.vim](https://github.com/Bakudankun/qline.vim) | The quick, fully-customizable status line plugin written in cutting-edge Vim9 script. | ⭐43 |
-| [vim-airline/vim-airline](https://github.com/vim-airline/vim-airline) | lean & mean status/tabline for vim that's light as air | ⭐17962 |
+| [vim-airline/vim-airline](https://github.com/vim-airline/vim-airline) | lean & mean status/tabline for vim that's light as air | ⭐17955 |
 | [kennypete/vim-tene](https://github.com/kennypete/vim-tene) | Vim 9 - teRNARY STATUSLIne | ⭐17 |
 | [ShayHill/vim9-limelight](https://github.com/ShayHill/vim9-limelight) | Shade unfocused windows. Give a bright statusline color for active windows *when splits are open*. | ⭐10 |
 
@@ -245,7 +248,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 | [utubo/vim-anypanel](https://github.com/utubo/vim-anypanel) | 📑This is a plugin that helps you customize the tab panel.  | ⭐5 |
 | [ubaldot/vim-extended-view](https://github.com/ubaldot/vim-extended-view) | A window is too small for your long buffer? Then, try this!   | ⭐6 |
 | [kennypete/vim-popped](https://github.com/kennypete/vim-popped) | A plugin for Vim providing commands that use Vim’s builtin popup window functionality. | ⭐10 |
-| [mattn/vim-smear-cursor](https://github.com/mattn/vim-smear-cursor) | *No description provided.* | ⭐6 |
+| [mattn/vim-smear-cursor](https://github.com/mattn/vim-smear-cursor) | *No description provided.* | ⭐7 |
 | [kennypete/vim9-winswap](https://github.com/kennypete/vim9-winswap) | A Vim9 script plugin enabling easy swapping and putting of windows | ⭐3 |
 
 ## Vim Internal
@@ -265,9 +268,10 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 |     |     |     |
 | --- | --- | --- |
 | [ubaldot/vim9-conversion-aid](https://github.com/ubaldot/vim9-conversion-aid) | A little help for upgrading your scripts to vim9 language. | ⭐17 |
-| [lacygoill/vim9asm](https://github.com/lacygoill/vim9asm) | *No description provided.* | ⭐24 |
-| [h-east/vim9ls](https://github.com/h-east/vim9ls) | A language server for Vim script, run by Vim itself | ⭐19 |
-| [neoclide/vimls-go](https://github.com/neoclide/vimls-go) | Vim script language server written in go | ⭐27 |
+| [lacygoill/vim9asm](https://github.com/lacygoill/vim9asm) | *No description provided.* | ⭐23 |
+| [h-east/vim9ls](https://github.com/h-east/vim9ls) | A language server for Vim script, run by Vim itself | ⭐20 |
+| [neoclide/vimls-go](https://github.com/neoclide/vimls-go) | Vim script language server written in go | ⭐28 |
+| [DanBradbury/vinter](https://github.com/DanBradbury/vinter) | vim9script linter | ⭐4 |
 
 ## Vimrc
 
@@ -275,7 +279,7 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 | --- | --- | --- |
 | [habamax/.vim](https://github.com/habamax/.vim) | Personal .vim | ⭐85 |
 | [kennypete/.vimrc](https://github.com/kennypete/.vimrc) | My .vimrc | ⭐4 |
-| [lacygoill/config](https://github.com/lacygoill/config/tree/main/.config/vim) | *No description provided.* | ⭐0 |
+| [lacygoill/config](https://github.com/lacygoill/config/tree/main/.config/vim) | *No description provided.* | ⭐1 |
 | [bennyyip/dot-vim](https://github.com/bennyyip/dot-vim) | *No description provided.* | ⭐9 |
 | [mao-yining/dotfile_vim](https://codeberg.org/mao-yining/dotfile_vim) | *No description provided.* | ⭐1 |
 | [64-bitman/vim-config](https://github.com/64-bitman/vim-config) | *No description provided.* | ⭐2 |
@@ -286,4 +290,4 @@ To submit a new plugin read [CONTRIBUTING.md](./CONTRIBUTING.md) first.
 
 |     |     |     |
 | --- | --- | --- |
-| [Galvarcus/bartleby](https://github.com/Galvarcus/bartleby) | A structured writing environment for Vim9. | ⭐0 |
+| [Galvarcus/bartleby](https://github.com/Galvarcus/bartleby) | A structured writing environment for Vim9. | ⭐1 |
